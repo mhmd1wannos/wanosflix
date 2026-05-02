@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse WanosFlix</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="browse.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="logo">WanosFlix</a>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">TV Shows</a>
+        <a href="#">Movies</a>
+        <a href="#">My list</a>
+      </div>
+      <div class="nav-right">
+        <input type="text" placeholder="🔍 Search" />
+        <img
+          class="avatar"
+          src="https://api.dicebear.com/7.x/bottts/svg?seed=wannos"
+          alt="avatar"
+        />
+      </div>
+    </nav>
+    <section class="featured">
+      <div class="featured-info">
+        <h1>Interstellar</h1>
+        <p>
+          A team of explorers travel through a wormhole in space in an attempt
+          to ensure humanity's survival.
+        </p>
+        <div class="featured-btns">
+          <button class="btn-play">▶ Play</button>
+          <button class="btn-more">ℹ More Info</button>
+        </div>
+      </div>
+    </section>
+    <section class="movies-section">
+      <h2 class="section-title">Trending Now</h2>
+      <div class="movies-row">
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>The Shawshank Redemption</p></div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+            alt=""
+          />
+          <div class="movie-info" onclick="window.location = 'movie.html'">
+            <p>Interstellar</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>The Matrix</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="movies-section">
+      <h2 class="section-title">Top Rated</h2>
+      <div class="movies-row">
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>Fight Club</p></div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>Avengers</p></div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>The Lord of Rings</p></div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>Forrest Gump</p></div>
+        </div>
+        <div class="movie-card">
+          <img
+            src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+            alt=""
+          />
+          <div class="movie-info"><p>Interstellar</p></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

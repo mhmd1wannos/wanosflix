@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "poppins", sans-serif;
+  background-color: #141414;
+  color: #fff;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 50px;
+  background: #000;
+  z-index: 10;
+}
+.logo {
+  font-family: "bebas neue", sans-serif;
+  font-size: 2rem;
+  color: #025185;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #fff;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.nav-right input {
+  background: #333;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  color: #fff;
+  font-family: "poppins", sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+}
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.featured {
+  height: 95vh;
+  background-image: url(https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg);
+  background-size: cover;
+  background-position: center top;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px 50px;
+}
+.featured-info {
+  max-width: 500px;
+  margin-bottom: 60px;
+}
+.featured-info h1 {
+  color: #179de5;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+.featured-info p {
+  font-size: 1rem;
+  color: #179de5;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+.featured-btns {
+  display: flex;
+  gap: 12px;
+}
+.btn-play {
+  background: #179de5;
+  color: #000;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-play:hover {
+  background: #025185;
+}
+.btn-more {
+  background: #179de5;
+  color: #0f0f0f;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-more:hover {
+  background: #025185;
+}
+.movies-section {
+  padding: 30px 50px;
+}
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #e5e5e5;
+}
+.movies-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+.movie-card {
+  min-width: 180px;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+  position: relative;
+}
+.movie-card:hover {
+  transform: scale(1.08);
+}
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+.movie-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 9));
+  padding: 20px 10px 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.movie-card:hover .movie-info {
+  opacity: 1;
+}
+.movie-info p {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #179de5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #179de5;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar arrows in movies row */
+.movies-row::-webkit-scrollbar {
+  height: 4px;
+}
